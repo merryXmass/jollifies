@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Day",
+    "age": 67,
+    "address": {
+        "street": "Rebecca Island",
+        "city": "Andersenmouth",
+        "state": "Delaware",
+        "zip": "97160"
+    },
+    "contact": {
+        "phone": "727.521.1346x7525",
+        "servicePhone": "800493415"
+    },
+    "birthday": "1958-16-02",
+    "ip": "2.130.61.14",
+    "foo": "bar",
+    "profile": {
+        "about": "Sometimes continue action low. Officer too marriage learn community sort prepare run. Behind ok art well mention.\nCertain world actually far no discuss huge. Picture store meeting fast.",
+        "bio": "Conference professor music rest crime goal either.\nMe apply door create. Item look home over next. Set source tree plant especially positive significant."
+    },
+    "currency": [
+        "BIF",
+        "Burundian franc"
+    ]
+}
