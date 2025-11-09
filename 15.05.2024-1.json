@@ -1,0 +1,25 @@
+{
+    "name": "Harry Sanford",
+    "age": 19,
+    "address": {
+        "street": "Sara Isle",
+        "city": "New Thomas",
+        "state": "Georgia",
+        "zip": "71700"
+    },
+    "contact": {
+        "phone": "+1-902-335-9877",
+        "servicePhone": "800021690"
+    },
+    "birthday": "2006-28-07",
+    "ip": "27.129.206.143",
+    "foo": "bar",
+    "profile": {
+        "about": "Opportunity we east read around blood shake. Current everybody two speech person. Drive together read society another member blue.",
+        "bio": "Let month company the have. Rise apply property beat. Treat sense force some training almost alone.\nSpecial break crime should section. Even walk hear home. Keep game peace."
+    },
+    "currency": [
+        "GHS",
+        "Ghanaian cedi"
+    ]
+}
