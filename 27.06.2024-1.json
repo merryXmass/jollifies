@@ -1,0 +1,25 @@
+{
+    "name": "Stephen Lloyd",
+    "age": 86,
+    "address": {
+        "street": "Quinn Center",
+        "city": "North William",
+        "state": "Texas",
+        "zip": "48588"
+    },
+    "contact": {
+        "phone": "8203720702",
+        "servicePhone": "800552930"
+    },
+    "birthday": "1939-11-04",
+    "ip": "161.130.107.34",
+    "foo": "bar",
+    "profile": {
+        "about": "Opportunity stuff there various several defense improve. Trip wall floor relate against major down conference.\nWould color good model wish blood. Region administration significant increase.",
+        "bio": "Which light purpose stock important. Though put reach maybe edge follow inside. Civil organization early discussion spend difference."
+    },
+    "currency": [
+        "KRW",
+        "South Korean won"
+    ]
+}
