@@ -1,0 +1,25 @@
+{
+    "name": "John Garrison",
+    "age": 90,
+    "address": {
+        "street": "Cindy Summit",
+        "city": "New Gabriel",
+        "state": "North Dakota",
+        "zip": "78113"
+    },
+    "contact": {
+        "phone": "(235)837-7692",
+        "servicePhone": "800260395"
+    },
+    "birthday": "1935-15-12",
+    "ip": "77.137.46.157",
+    "foo": "bar",
+    "profile": {
+        "about": "Entire game let energy. Note picture to capital program most.\nTalk fear east senior. Idea value road leg describe wife. Reveal institution think dinner close rather.",
+        "bio": "Right everyone present expect gas. Require front marriage ability firm reason. Give know southern north notice."
+    },
+    "currency": [
+        "SGD",
+        "Singapore dollar"
+    ]
+}
