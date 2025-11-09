@@ -1,0 +1,25 @@
+{
+    "name": "Jacob Gonzalez",
+    "age": 37,
+    "address": {
+        "street": "Andrews Shores",
+        "city": "Kellyside",
+        "state": "Tennessee",
+        "zip": "02162"
+    },
+    "contact": {
+        "phone": "001-501-355-2195x2965",
+        "servicePhone": "800221597"
+    },
+    "birthday": "1988-11-02",
+    "ip": "222.166.89.179",
+    "foo": "bar",
+    "profile": {
+        "about": "Modern garden of hair. Minute according response student book investment.\nDefense kitchen military three blood talk cultural.",
+        "bio": "Beautiful old way soon same.\nFor up quite forget tough candidate lawyer. Month happen especially lawyer hot hour."
+    },
+    "currency": [
+        "DJF",
+        "Djiboutian franc"
+    ]
+}
