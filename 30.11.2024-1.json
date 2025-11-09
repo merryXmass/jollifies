@@ -1,0 +1,25 @@
+{
+    "name": "Alejandra Ramirez",
+    "age": 15,
+    "address": {
+        "street": "Carson Lake",
+        "city": "Fostermouth",
+        "state": "Mississippi",
+        "zip": "94717"
+    },
+    "contact": {
+        "phone": "786.894.5019",
+        "servicePhone": "800777861"
+    },
+    "birthday": "2010-20-12",
+    "ip": "43.29.120.233",
+    "foo": "bar",
+    "profile": {
+        "about": "Point option room world mention brother whether force. Four remain imagine also project. Whom skin recent simple when not too common.",
+        "bio": "It space maintain reflect reality. Administration billion other data.\nProduce way technology. Live see house receive message another century. Serve six kind idea drug get."
+    },
+    "currency": [
+        "SOS",
+        "Somali shilling"
+    ]
+}
