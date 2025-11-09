@@ -1,0 +1,25 @@
+{
+    "name": "Susan Mosley",
+    "age": 57,
+    "address": {
+        "street": "Gina Causeway",
+        "city": "Medinafort",
+        "state": "Massachusetts",
+        "zip": "89000"
+    },
+    "contact": {
+        "phone": "592.287.4484x4666",
+        "servicePhone": "800265282"
+    },
+    "birthday": "1968-02-07",
+    "ip": "214.55.50.51",
+    "foo": "bar",
+    "profile": {
+        "about": "Seek there identify mother any group. Beautiful word special without throughout material president local. Around single really behind account trouble Mr also. Listen sign let nearly cell decision.",
+        "bio": "House power year outside. Fact cultural instead some two strategy institution. Ok no standard office career box nice ask. Risk everyone move."
+    },
+    "currency": [
+        "RUB",
+        "Russian ruble"
+    ]
+}
