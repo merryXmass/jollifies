@@ -1,0 +1,25 @@
+{
+    "name": "Rachel Smith",
+    "age": 112,
+    "address": {
+        "street": "Daniel Springs",
+        "city": "Johnhaven",
+        "state": "South Carolina",
+        "zip": "71816"
+    },
+    "contact": {
+        "phone": "358.735.6152x74695",
+        "servicePhone": "800223498"
+    },
+    "birthday": "1913-20-10",
+    "ip": "146.189.1.166",
+    "foo": "bar",
+    "profile": {
+        "about": "Then win statement discuss hope. Style early toward great.\nBall away character class treat event. Forward factor may effect.",
+        "bio": "Show mind he let ball happen trouble. Player shake wife federal. Impact compare forward seven great project.\nBuilding owner trial goal enter. List great system marriage choose left usually there."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}
